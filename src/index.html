@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css">
+    <script>
+        function toggleTheme() {
+            document.querySelector('html').classList.toggle('dark');
+
+            const themeButton = document.getElementById('theme').innerHTML = document.querySelector('html').classList.contains('dark') ? 'Light' : 'Dark';
+        }
+    </script>
+</head>
+
+<body class="bg-white text-black dark:bg-neutral-950 dark:text-neutral-100 font-poppins">
+
+    <header
+        class="text-black sticky top-0 z-50 backdrop-blur-md bg-white/70 px-8 xl:p-0 dark:text-white dark:bg-neutral-900/70">
+        <section class="max-w-7xl mx-auto py-4 flex justify-between items-center ">
+            <p class="font-medium text-xl dark:text-white">Site name</p>
+
+            <nav class="flex gap-2 md:gap-12 items-center font-medium text-base">
+                <img src="/public/menu.svg" alt="menu" class="md:hidden">
+
+                <div class="hidden md:flex gap-10">
+                    <a href="/src/index.html">Home</a>
+                    <a href="/src/article.html">Article</a>
+                    <a href="/src/shop.html">Shop</a>
+                    <a href="/src/product.html">Products</a>
+                    <a href="/src/about.html">About</a>
+                </div>
+
+                <button id="theme" onclick="toggleTheme()" class="btn-primary">
+                    Dark
+                </button>
+            </nav>
+        </section>
+    </header>
+
+    <main class="py-5">
+        <section class="py-10">
+            <div class="max-w-7xl mx-auto px-8 xl:px-0">
+                <div class="max-w-xl">
+                    <h1 class="text-2xl md:text-3xl lg:text-4xl font-bold pb-5 dark:text-white">Landing Page Title</h1>
+
+                    <p class="text-lg font-normal text-[#000000BF] pb-8 dark:text-white/70">
+                        Subheading that sets up context, shares more info about the website, or generally gets people
+                        psyched to
+                        keep scrolling.
+                    </p>
+
+                    <button class="btn-primary">
+                        Button
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-10">
+            <div class="max-w-7xl mx-auto px-8 xl:px-0">
+                <img src="/public/hero-image.png" alt="Hero Image" class="w-full max-h-160 rounded-lg">
+            </div>
+        </section>
+
+        <section class="py-10">
+            <div class="max-w-7xl mx-auto px-8 xl:px-0">
+                <h2 class="text-3xl font-semibold pb-12 dark:text-white">Section Heading</h2>
+
+                <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="card dark:bg-neutral-950 dark:border-white/10">
+                        <img src="/public/card-image-1.png" alt="Image" class="card-image">
+
+                        <h4 class="card-title">Subheading</h4>
+
+                        <p class="card-desc">
+                            Body text for whatever you’d like to add more to the subheading.
+                        </p>
+                    </div>
+                    <div class="card dark:bg-neutral-950 dark:border-white/10">
+                        <img src="/public/card-image-2.png" alt="Image" class="card-image">
+
+                        <h4 class="card-title">Subheading</h4>
+
+                        <p class="card-desc">
+                            Body text for whatever you’d like to expand on the main point.
+                        </p>
+                    </div>
+                    <div class="card dark:bg-neutral-950 dark:border-white/10">
+                        <img src="/public/card-image-3.png" alt="Image" class="card-image">
+
+                        <h4 class="card-title">Subheading</h4>
+
+                        <p class="card-desc">
+                            Body text for whatever you’d like to add more to the subheading.
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <section class="py-10">
+            <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6 px-8 xl:px-0">
+                <div class="content flex flex-col justify-around gap-4 h-full">
+                    <h2 class="text-3xl font-semibold dark:text-white">Section Heading</h2>
+
+                    <section class="flex flex-col gap-6 max-w-sm">
+                        <div>
+                            <h3 class="side-content-heading">Subheading</h3>
+                            <p class="side-content-desc">
+                                Body text for whatever you’d like to expand on the main point.
+                            </p>
+                        </div>
+                        <div>
+                            <h3 class="side-content-heading">Subheading</h3>
+                            <p class="side-content-desc">
+                                Body text for whatever you’d like to say. Add main takeaway points, quotes, anecdotes.
+                            </p>
+                        </div>
+                        <div>
+                            <h3 class="side-content-heading">Subheading</h3>
+                            <p class="side-content-desc">
+                                Body text for whatever you’d like to add more to the main point. It provides details,
+                                explanations, and context.
+                            </p>
+                        </div>
+                    </section>
+
+                    <div class="flex gap-4">
+                        <button class="btn-primary">Button</button>
+                        <button class="btn-secondary">Secondary button</button>
+                    </div>
+                </div>
+
+                <img src="/public/side-image.png" alt="side image"
+                    class="w-full max-h-160 rounded-lg -order-1 md:order-1">
+            </div>
+        </section>
+
+        <section class="py-10">
+            <div class="max-w-7xl mx-auto px-8 xl:px-0">
+                <h2 class="text-3xl font-semibold pb-12 dark:text-white">Section Heading</h2>
+
+                <section class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="card dark:bg-neutral-950 dark:border-white/10">
+                        <img src="/public/card-image-4.png" alt="Image" class="card-image">
+
+                        <h4 class="card-title">Subheading</h4>
+
+                        <p class="card-desc">
+                            Body text for whatever you’d like to add more to the subheading.
+                        </p>
+                    </div>
+                    <div class="card dark:bg-neutral-950 dark:border-white/10">
+                        <img src="/public/card-image-5.png" alt="Image" class="card-image">
+
+                        <h4 class="card-title">Subheading</h4>
+
+                        <p class="card-desc">
+                            Body text for whatever you’d like to expand on the main point.
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <section class="py-10">
+            <div class="max-w-7xl mx-auto px-8 xl:px-0">
+                <h2 class="text-3xl font-semibold pb-12 dark:text-white">Section Heading</h2>
+
+                <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="review-card dark:bg-neutral-900 dark:border dark:border-white/10">
+                        <p class="review-card-text">“A terrific piece of praise”</p>
+
+                        <div class="flex gap-6">
+                            <img src="/public/profile-image-1.png" alt="profile image" class="review-card-image">
+                            <div>
+                                <h4 class="review-card-name">Name</h4>
+                                <p class="review-card-desc">Description</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card dark:bg-neutral-900 dark:border dark:border-white/10">
+                        <p class="review-card-text">“A fantastic bit of feedback”</p>
+
+                        <div class="flex gap-6">
+                            <img src="/public/profile-image-2.png" alt="profile image" class="review-card-image">
+                            <div>
+                                <h4 class="review-card-name">Name</h4>
+                                <p class="review-card-desc">Description</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card dark:bg-neutral-900 dark:border dark:border-white/10">
+                        <p class="review-card-text">“A genuinely glowing review”</p>
+
+                        <div class="flex gap-6">
+                            <img src="/public/profile-image-3.png" alt="profile image" class="review-card-image">
+                            <div>
+                                <h4 class="review-card-name">Name</h4>
+                                <p class="review-card-desc">Description</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </section>
+
+        <section class="bg-[#F7F7F7] dark:bg-neutral-900 my-10">
+            <section
+                class="max-w-7xl mx-auto flex flex-col md:flex-row gap-8 md:gap-0 justify-between items-center py-16 px-8 xl:px-0">
+                <h2 class="text-3xl font-bold dark:text-white">Section Heading</h2>
+
+                <div class="flex gap-4">
+                    <button class="btn-primary">Button</button>
+                    <button class="btn-secondary">Secondary button</button>
+                </div>
+            </section>
+        </section>
+    </main>
+
+    <footer
+        class="max-w-7xl mx-auto mb-12 flex flex-col gap-14 md:gap-0 md:flex-row justify-between px-8 xl:p-0 dark:text-white">
+        <section class="flex flex-col justify-between items-center md:items-stretch gap-8 md:gap-20">
+            <h3 class="text-xl font-bold dark:text-white">Site name</h3>
+            <nav class="flex gap-6">
+                <img src="/public/facebook.svg" alt="Logo" class="w-6 h-6">
+                <img src="/public/facebook.svg" alt="Logo" class="w-6 h-6">
+                <img src="/public/facebook.svg" alt="Logo" class="w-6 h-6">
+                <img src="/public/facebook.svg" alt="Logo" class="w-6 h-6">
+            </nav>
+        </section>
+
+        <section class="flex justify-between gap-8 md:gap-25 lg:gap-35 lg:pr-28 md:pr-14 px-8">
+            <div class="flex flex-col gap-5">
+                <h4 class="text-lg font-semibold dark:text-white">Topic</h4>
+                <p>Page</p>
+                <p>Page</p>
+                <p>Page</p>
+            </div>
+            <div class="flex flex-col gap-5">
+                <h4 class="text-lg font-semibold dark:text-white">Topic</h4>
+                <p>Page</p>
+                <p>Page</p>
+                <p>Page</p>
+            </div>
+            <div class="flex flex-col gap-5">
+                <h4 class="text-lg font-semibold dark:text-white">Topic</h4>
+                <p>Page</p>
+                <p>Page</p>
+                <p>Page</p>
+            </div>
+        </section>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css">
+    <script>
+        function toggleTheme() {
+            document.querySelector('html').classList.toggle('dark');
+
+            const themeButton = document.getElementById('theme').innerHTML = document.querySelector('html').classList.contains('dark') ? 'Light' : 'Dark';
+        }
+    </script>
+</head>
+
+<body class="bg-white text-black dark:bg-neutral-950 dark:text-neutral-100 font-poppins">
+
+    <header
+        class="text-black sticky top-0 z-50 backdrop-blur-md bg-white/70 px-8 xl:p-0 dark:text-white dark:bg-neutral-900/70">
+        <section class="max-w-7xl mx-auto py-4 flex justify-between items-center ">
+            <p class="font-medium text-xl dark:text-white">Site name</p>
+
+            <nav class="flex gap-2 md:gap-12 items-center font-medium text-base">
+                <img src="/public/menu.svg" alt="menu" class="md:hidden">
+
+                <div class="hidden md:flex gap-10">
+                    <a href="/src/index.html">Home</a>
+                    <a href="/src/article.html">Article</a>
+                    <a href="/src/shop.html">Shop</a>
+                    <a href="/src/product.html">Products</a>
+                    <a href="/src/about.html">About</a>
+                </div>
+
+                <button id="theme" onclick="toggleTheme()" class="btn-primary">
+                    Dark
+                </button>
+            </nav>
+        </section>
+    </header>
+
+    <main class="py-5 mb-15">
+        <section class="py-10">
+            <div class="max-w-7xl mx-auto px-8 xl:px-0 flex flex-col sm:flex-row gap-10 sm:gap-4 justify-between">
+                <div class="max-w-140 max-h-140">
+                    <img src="/public/product-image-1.jpg" alt="Product Image"
+                        class="h-full w-full rounded-lg object-cover">
+                </div>
+
+                <div class="flex flex-col gap-4 justify-start max-w-lg">
+                    <h1 class="text-2xl font-semibold">Product Name</h1>
+
+                    <h4 class="text-lg font-normal text-gray-600">subheading</h4>
+
+                    <p class="text-xl font-medium">$10.99</p>
+
+                    <p class="text-base text-gray-500">
+                        Body text for describing what this product is and why this product is simply a must-buy.
+                    </p>
+
+                    <button class="btn-primary">Add to Cart</button>
+
+                    <p class="text-base font-light text-gray-600">Text box for additional details or fine print</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-10">
+            <div class="max-w-7xl mx-auto px-8 xl:px-0">
+                <h2 class="text-3xl font-semibold pb-12 dark:text-white">Section Heading</h2>
+
+                <section class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="card gap-2 dark:bg-neutral-950 dark:border-white/10">
+                        <img src="/public/card-image-1.png" alt="Image" class="card-image">
+
+                        <h4 class="card-title">Product</h4>
+
+                        <p class="card-desc">
+                            Description of first product
+                        </p>
+
+                        <p class="card-desc font-semibold">
+                            $10.99
+                        </p>
+                    </div>
+                    <div class="card gap-2 dark:bg-neutral-950 dark:border-white/10">
+                        <img src="/public/card-image-2.png" alt="Image" class="card-image">
+
+                        <h4 class="card-title">Product</h4>
+
+                        <p class="card-desc">
+                            Description of second product
+                        </p>
+
+                        <p class="card-desc font-semibold">
+                            $10.99
+                        </p>
+                    </div>
+                    <div class="card gap-2 dark:bg-neutral-950 dark:border-white/10">
+                        <img src="/public/card-image-3.png" alt="Image" class="card-image">
+
+                        <h4 class="card-title">Product</h4>
+
+                        <p class="card-desc">
+                            Description of third product
+                        </p>
+
+                        <p class="card-desc font-semibold">
+                            $10.99
+                        </p>
+                    </div>
+                    <div class="card gap-2 dark:bg-neutral-950 dark:border-white/10">
+                        <img src="/public/card-image-3.png" alt="Image" class="card-image">
+
+                        <h4 class="card-title">Product</h4>
+
+                        <p class="card-desc">
+                            Description of third product
+                        </p>
+
+                        <p class="card-desc font-semibold">
+                            $10.99
+                        </p>
+                    </div>
+                    <div class="card gap-2 dark:bg-neutral-950 dark:border-white/10">
+                        <img src="/public/card-image-3.png" alt="Image" class="card-image">
+
+                        <h4 class="card-title">Product</h4>
+
+                        <p class="card-desc">
+                            Description of third product
+                        </p>
+
+                        <p class="card-desc font-semibold">
+                            $10.99
+                        </p>
+                    </div>
+                    <div class="card gap-2 dark:bg-neutral-950 dark:border-white/10">
+                        <img src="/public/card-image-3.png" alt="Image" class="card-image">
+
+                        <h4 class="card-title">Product</h4>
+
+                        <p class="card-desc">
+                            Description of third product
+                        </p>
+
+                        <p class="card-desc font-semibold">
+                            $10.99
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </section>
+    </main>
+
+    <footer
+        class="max-w-7xl mx-auto mb-12 flex flex-col gap-14 md:gap-0 md:flex-row justify-between px-8 xl:p-0 dark:text-white">
+        <section class="flex flex-col justify-between items-center md:items-stretch gap-8 md:gap-20">
+            <h3 class="text-xl font-bold dark:text-white">Site name</h3>
+            <nav class="flex gap-6">
+                <img src="/public/facebook.svg" alt="Logo" class="w-6 h-6">
+                <img src="/public/facebook.svg" alt="Logo" class="w-6 h-6">
+                <img src="/public/facebook.svg" alt="Logo" class="w-6 h-6">
+                <img src="/public/facebook.svg" alt="Logo" class="w-6 h-6">
+            </nav>
+        </section>
+
+        <section class="flex justify-between gap-8 md:gap-25 lg:gap-35 lg:pr-28 md:pr-14 px-8">
+            <div class="flex flex-col gap-5">
+                <h4 class="text-lg font-semibold dark:text-white">Topic</h4>
+                <p>Page</p>
+                <p>Page</p>
+                <p>Page</p>
+            </div>
+            <div class="flex flex-col gap-5">
+                <h4 class="text-lg font-semibold dark:text-white">Topic</h4>
+                <p>Page</p>
+                <p>Page</p>
+                <p>Page</p>
+            </div>
+            <div class="flex flex-col gap-5">
+                <h4 class="text-lg font-semibold dark:text-white">Topic</h4>
+                <p>Page</p>
+                <p>Page</p>
+                <p>Page</p>
+            </div>
+        </section>
+    </footer>
+</body>
+
+</html>

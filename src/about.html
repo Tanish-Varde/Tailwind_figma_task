@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html class="" lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./output.css">
+    <script>
+        function toggleTheme() {
+            document.querySelector('html').classList.toggle('dark');
+
+            const themeButton = document.getElementById('theme').innerHTML = document.querySelector('html').classList.contains('dark') ? 'Light' : 'Dark';
+        }
+    </script>
+</head>
+
+<body class="bg-white text-black dark:bg-neutral-950 dark:text-neutral-100 font-poppins">
+
+    <header
+        class="text-black sticky top-0 z-50 backdrop-blur-md bg-white/70 px-8 xl:p-0 dark:text-white dark:bg-neutral-900/70">
+        <section class="max-w-7xl mx-auto py-4 flex justify-between items-center ">
+            <p class="font-medium text-xl dark:text-white">Site name</p>
+
+            <nav class="flex gap-2 md:gap-12 items-center font-medium text-base">
+                <img src="/public/menu.svg" alt="menu" class="md:hidden">
+
+                <div class="hidden md:flex gap-10">
+                    <a href="/src/index.html">Home</a>
+                    <a href="/src/article.html">Article</a>
+                    <a href="/src/shop.html">Shop</a>
+                    <a href="/src/product.html">Products</a>
+                    <a href="/src/about.html">About</a>
+                </div>
+
+                <button id="theme" onclick="toggleTheme()" class="btn-primary">
+                    Dark
+                </button>
+            </nav>
+        </section>
+    </header>
+
+    <main class="py-10">
+        <section class="max-w-7xl mx-auto mb-15">
+
+            <div class="grid grid-cols-1 sm:grid-cols-[8fr_4fr] gap-12 px-8 xl:p-0">
+                <div class="flex flex-col gap-4 max-w-2xl">
+                    <h1 class="text-3xl font-bold dark:text-white">About</h1>
+
+                    <h4 class="text-lg font-normal text-gray-500">Subheading for description or instructions</h4>
+
+                    <p class="text-base whitespace-pre-line">
+                        Body text for your whole article or post. We’ll put in some lorem ipsum to show how a filled-out
+                        page might look:
+
+                        Excepteur efficient emerging, minim veniam anim aute carefully curated Ginza conversation
+                        exquisite perfect nostrud nisi intricate Content. Qui international first-class nulla ut.
+                        Punctual adipisicing, essential lovely queen tempor eiusmod irure. Exclusive izakaya charming
+                        Scandinavian impeccable aute quality of life soft power pariatur Melbourne occaecat discerning.
+                        Qui wardrobe aliquip, et Porter destination Toto remarkable officia Helsinki excepteur Basset
+                        hound. Zürich sleepy perfect consectetur.
+                    </p>
+                </div>
+
+                <div class="sm:sticky top-20 min-h-75">
+                    <img src="/public/about-image.png" alt="Image description" class="rounded-lg h-full object-cover">
+                </div>
+
+                <div class="max-w-lg h-full flex flex-col gap-5">
+                    <h2 class="text-xl font-semibold dark:text-white">Contact me</h2>
+
+                    <form class="flex flex-col gap-5" action="">
+                        <div class="flex flex-col sm:flex-row gap-4 sm:gap-12 flex-1">
+                            <div class="flex flex-col gap-2 flex-1">
+                                <label for="first-name" class="text-sm font-medium text-gray-900 dark:text-white">First name</label>
+                                <input type="text" placeholder="Jane"
+                                    class=" p-1 border border-gray-300 rounded-md placeholder:pl-3" id="first-name"
+                                    name="first-name">
+                            </div>
+                            <div class="flex flex-col gap-2 flex-1">
+                                <label for="last-name" class="text-sm font-medium text-gray-900 dark:text-white">Last name</label>
+                                <input type="text" placeholder="Doe"
+                                    class=" p-1 border border-gray-300 rounded-md placeholder:pl-3" id="last-name"
+                                    name="last-name">
+                            </div>
+                        </div>
+
+                        <div class="flex flex-col gap-2">
+                            <label for="email" class="text-sm font-medium text-gray-900 dark:text-white">Email Address</label>
+                            <input type="email" placeholder="email@janesfakedomain.net"
+                                class="p-1 border border-gray-300 rounded-md placeholder:pl-3" id="email" name="email">
+                        </div>
+
+                        <div class="flex flex-col gap-2">
+                            <label for="message" class="text-sm font-medium text-gray-900 dark:text-white">Message</label>
+                            <textarea placeholder="Your message here..."
+                                class="p-1 border border-gray-300 rounded-md placeholder:pl-3" id="message"
+                                name="message" rows="4"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-primary">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer
+        class="max-w-7xl mx-auto mb-12 flex flex-col gap-14 md:gap-0 md:flex-row justify-between px-8 xl:p-0 dark:text-white">
+        <section class="flex flex-col justify-between items-center md:items-stretch gap-8 md:gap-20">
+            <h3 class="text-xl font-bold dark:text-white">Site name</h3>
+            <nav class="flex gap-6">
+                <img src="/public/facebook.svg" alt="Logo" class="w-6 h-6">
+                <img src="/public/facebook.svg" alt="Logo" class="w-6 h-6">
+                <img src="/public/facebook.svg" alt="Logo" class="w-6 h-6">
+                <img src="/public/facebook.svg" alt="Logo" class="w-6 h-6">
+            </nav>
+        </section>
+
+        <section class="flex justify-between gap-8 md:gap-25 lg:gap-35 lg:pr-28 md:pr-14 px-8">
+            <div class="flex flex-col gap-5">
+                <h4 class="text-lg font-semibold dark:text-white">Topic</h4>
+                <p>Page</p>
+                <p>Page</p>
+                <p>Page</p>
+            </div>
+            <div class="flex flex-col gap-5">
+                <h4 class="text-lg font-semibold dark:text-white">Topic</h4>
+                <p>Page</p>
+                <p>Page</p>
+                <p>Page</p>
+            </div>
+            <div class="flex flex-col gap-5">
+                <h4 class="text-lg font-semibold dark:text-white">Topic</h4>
+                <p>Page</p>
+                <p>Page</p>
+                <p>Page</p>
+            </div>
+        </section>
+    </footer>
+</body>
+
+</html>

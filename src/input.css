@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Pliant:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --font-poppins: 'Poppins', sans-serif;
+}
+
+
+
+@utility btn-primary {
+    @apply py-2 px-3 md:py-3.5 md:px-6 bg-black rounded-lg text-white dark:bg-white dark:text-black cursor-pointer hover:opacity-80 transition-opacity duration-300;
+}
+
+@utility btn-secondary {
+    @apply py-1.5 px-3 md:py-3.5 md:px-6 bg-[#e631310d] shadow border-black text-black font-semibold rounded-lg dark:bg-white/10 dark:border dark:border-white/20 dark:text-white;
+}
+
+
+
+
+@utility card {
+    @apply flex flex-col items-start justify-center lg:gap-4 bg-white rounded-lg;
+}
+
+@utility card-image {
+    @apply w-full max-h-101 rounded-lg aspect-video object-cover;
+}
+
+@utility card-title {
+    @apply text-lg font-semibold lg:text-xl lg:font-bold pt-4;
+}
+
+@utility card-desc {
+    @apply text-sm font-light lg:text-[16px] lg:font-normal text-[#828282];
+}
+
+
+
+
+@utility side-content-heading {
+    @apply text-lg font-semibold lg:font-medium lg:text-xl pb-2;
+}
+
+@utility side-content-desc {
+    @apply text-sm font-light lg:text-lg lg:font-normal text-[#828282];
+}
+
+
+
+
+@utility review-card {
+    @apply flex flex-col justify-center items-start gap-8 border border-gray-400 rounded-xl p-6;
+}
+
+@utility review-card-text {
+    @apply text-xl font-medium;
+}
+
+@utility review-card-image {
+    @apply w-12 h-12 rounded-full object-cover;
+}
